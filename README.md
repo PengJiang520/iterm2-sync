@@ -15,7 +15,7 @@ bash setup_iterm2_sync_old_mac_git.sh "$REPO_URL" "$SYNC_DIR"
 ```
 这会：
 - 若目录未建/非仓库：自动 `git clone`；否则自动 `git pull`。
-- 将 iTerm2 设置为从 `SYNC_DIR` 读取/保存偏好。
+- 将 iTerm2 设置为从 `SYNC_DIR` 读取/保存偏好，并写入 `com.googlecode.iterm2.plist`。
 - 备份 Dynamic Profiles、常见字体到 `fonts/`，可选备份 `.zshrc`/`.p10k.zsh` 到 `extras/`。
 - 自动 `git add/commit/push` 到远端默认分支。
 
